@@ -35,6 +35,7 @@ Here are some of my SlackBuilds for Slackware Linux.
 ### network
 
 - slowhttptest
+- t50
 
 ### System
 
